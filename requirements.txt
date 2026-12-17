@@ -1,0 +1,18 @@
+# Core data analysis dependencies
+pandas
+numpy
+matplotlib
+plotly
+
+# Statistical modelling and machine learning
+scipy
+statsmodels
+scikit-learn
+
+# Application and API (introduced in later milestones)
+streamlit
+fastapi
+uvicorn
+
+# Testing
+pytest
